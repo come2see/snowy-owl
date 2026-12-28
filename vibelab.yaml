@@ -9,7 +9,7 @@ app:
   # Required, max 80 characters
   slogan: "A simple counter, one tap at a time."
   # Required, max 1000 characters
-  description: "Open Snowy Owl and tap Add 1 to count. The current total stays in view beside the app name and version."
+  description: "Tap Add 1 to increase the counter by one. The screen shows the current count and app version."
   # Required, select exactly 1 preset content tag key (avoid vibelab_server_all_apps_type_other when a specific tag applies):
   #   - vibelab_server_vibe_app_tag_utility (Utilities)
   #   - vibelab_server_vibe_app_tag_productivity (Productivity)
@@ -51,7 +51,7 @@ build:
   # Required: public (US only allows public repositories)
   repo_visibility: "public"
   # Optional: 40-char non-zero hex commit SHA (omit to use local git HEAD)
-  # commit_sha: ""
+  commit_sha: "e1be948630844254f1bd7c0e01853ca541543bcd"
   # Required: android_spatial | unity | ue | godot | custom (max 20 characters)
   tech_stack: "Android"
   # Required: Claude Code | Codex CLI | Cursor | GitHub Copilot | Trae CLI | custom (max 20 characters)
