@@ -4,7 +4,7 @@
 app:
   # Optional: auto-filled by `add` (positive integer App ID when bound to an existing app)
   # Required, max 50 characters
-  id: "7722756532257177613"
+  id: "7724152312427560974"
   name: "Snowy Owl"
   # Required, max 80 characters
   slogan: "A simple counter, one tap at a time."
