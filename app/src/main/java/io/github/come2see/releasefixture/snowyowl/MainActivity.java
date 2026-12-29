@@ -38,6 +38,7 @@ public final class MainActivity extends Activity {
         root.addView(version);
 
         TextView status = new TextView(this);
+        status.setAccessibilityLiveRegion(android.view.View.ACCESSIBILITY_LIVE_REGION_POLITE);
         status.setTextSize(22);
         status.setGravity(Gravity.CENTER);
         status.setPadding(0, pad, 0, pad);
